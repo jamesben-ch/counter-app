@@ -16,6 +16,7 @@
 ## Environment Variables
 
 ```html
+NODE_ENV=production
 # React Dev Port
 PORT=3000
 REACT_APP_VERSION=1.0.0
