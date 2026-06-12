@@ -48,7 +48,7 @@ The page will reload if you make edits. You will also see any lint errors in the
 
 Runs the app in the production mode.
 
-Open [http://localhost:3100](http://localhost:3100) to view the frontend in the browser.
+Open [http://localhost:3000](http://localhost:3000) to view the frontend in the browser.
 
 
 ### `npm run build` - only available for frontend

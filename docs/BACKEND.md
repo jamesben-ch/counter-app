@@ -16,17 +16,14 @@
 ## Environment Variables
 
 ```
-NODE_ENV=development
+NODE_ENV=production
 
 # Database Information
-DB_HOST=localhost
-DB_NAME=database
-DB_USER=postgres
-DB_PASSWORD=password
+DB_HOST=<db hostname>
+DB_NAME=<db name>
+DB_USER=<db user> do not set postgres
+DB_PASSWORD=<db password>
 
-# Test Secret for /api/health/secret
-PASSPHRASE=secret
-```
 
 ## Available Scripts
 
@@ -51,7 +48,7 @@ npx sequelize-cli db:migrate
 Runs the app in the development mode.
 
 Open [http://localhost:8080](http://localhost:8080) to view the backend in the browser.
-Open [http://localhost:3100](http://localhost:3100) to view the frontend in the browser.
+Open [http://localhost:3000](http://localhost:3000) to view the frontend in the browser.
 
 The page will reload if you make edits. You will also see any lint errors in the console.
 
@@ -61,6 +58,6 @@ The page will reload if you make edits. You will also see any lint errors in the
 
 Runs the app in the production mode.
 Open [http://localhost:8080](http://localhost:8080) to view the backend in the browser.
-Open [http://localhost:3100](http://localhost:3100) to view the frontend in the browser.
+Open [http://localhost:3000](http://localhost:3000) to view the frontend in the browser.
 
 [Back To The Top](#backend)

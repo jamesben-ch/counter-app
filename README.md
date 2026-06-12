@@ -52,8 +52,8 @@ The backend and frontend are combined in this project. To control the behavior o
 | `DB_USER`                 | Database user, sourced from `counter-database` secret             |
 | `DB_NAME`                 | Database name, sourced from `counter-database` secret             |
 | `DB_PASSWORD`             | Database password, sourced from `counter-database` secret         |
-| `DB_HOST`                 | Database host, sourced from `counter-config` ConfigMap            |
-| `BACKEND_URL`             | Backend URL, sourced from `counter-config` ConfigMap              |
+| `DB_HOST`                 | Database host, sourced from `counter-config` Env                  |
+| `BACKEND_URL`             | Backend URL, sourced from `counter-config` Env                    |
 | `NODE_ENV`                | Node.js environment setting (e.g., `development`, `production`)   |
 
 [Back To The Top](#counter-app)
