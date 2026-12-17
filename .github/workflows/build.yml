@@ -1,0 +1,36 @@
+name: build
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+env:
+  REGISTRY: ghcr.io
+  OWNER: ${{ github.repository_owner }}
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      packages: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: docker/login-action@v3
+        with:
+          registry: ghcr.io
+          username: ${{ github.actor }}
+          password: ${{ secrets.GITHUB_TOKEN }}
+      - name: Build and push backend
+        run: |
+          IMG=${REGISTRY}/${OWNER,,}/counter-backend
+          docker build -t $IMG:v1 -t $IMG:${{ github.sha }} -f Dockerfile.backend .
+          docker push --all-tags $IMG
+      - name: Build and push frontend
+        run: |
+          IMG=${REGISTRY}/${OWNER,,}/counter-frontend
+          docker build -t $IMG:v1 -t $IMG:${{ github.sha }} -f Dockerfile.frontend .
+          docker push --all-tags $IMG
+
+  
